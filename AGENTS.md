@@ -1,5 +1,17 @@
 # Permanent development instructions
 
+## Shared project context (read at startup)
+
+Before broad searches, read `agent_context/PROJECT_STATE.md` and then the
+role shortcut (`DEVELOPMENT.md` or `QA.md`). Consult `KNOWN_FACTS.md`,
+`BUILD_COMMANDS.md`, `ARTIFACT_INDEX.md`, `RESOLVED_ISSUES.md`, and
+`NEXT_TASKS.md` only for the relevant change. At the end of a significant task,
+update only affected entries and link to authoritative evidence. Keep verified
+facts separate from hypotheses and candidate-specific results. Do not copy
+logs or proprietary payloads into this context. `/root/development` and
+`/root/qa` are agent role labels when those agents are assigned; they are not
+assumed repository directories.
+
 ## Scope and target
 
 - Build Ensoniq-inspired instruments and effects for the original Akai Force:
